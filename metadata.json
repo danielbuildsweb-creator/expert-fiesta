@@ -1,0 +1,5 @@
+{
+  "name": "Re App",
+  "description": "The Re App: deposit stablecoins into reUSD and reUSDe, track your portfolio and Re Points, and monitor live protocol metrics.",
+  "requestFramePermissions": []
+}
